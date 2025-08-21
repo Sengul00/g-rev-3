@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            display: flex;
+            justify-content: center;
+        }
+        .container{
+            width: 450px;
+            height: 550px;
+            background-color: #1d2122;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 60px;
+            font-family: 'Inter', sans-serif;
+        }
+        .üst{
+            display: grid;
+            grid-template-columns: 200px 200px;
+            grid-template-rows: 150px 110px;
+            gap: 5px;
+            font-size: 15px;
+        }
+        .kutu{
+            background-color: #292d2e;
+            border-radius: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .nvıdıa{
+            margin: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .tesla{
+            margin: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .alt{
+            display: flex;
+            gap: 30px;
+            flex-direction: column;
+            font-size: 18px;
+        }
+        .yukari{
+            display: flex;
+            gap: 80px;
+            flex-direction: row;
+            justify-content: space-evenly;
+
+        }
+        .asagi{
+            display: flex;
+            gap:80px;
+            flex-direction: row;
+            justify-content: space-evenly;
+        }
+        .bilgi p {
+            margin: 2px 0;       
+            line-height: 1.2;   
+        }
+        
+        .dolar p{
+            text-align: right;
+            margin: 2px 0;       
+            line-height: 1.2;
+        }
+        img{
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .gri{
+            color: #858989;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="üst">
+            <div class="kutu">
+                <img src="icons/plus.png" width="20px" height="20px" alt="">
+                <h3>Add money</h3>
+            </div>
+            <div class="kutu">
+                <img src="icons/Ekran Resmi 2025-07-28 19.44.18.png" width="45px" height="30px" alt="">
+                <h3>Exchange</h3>
+            </div>
+            <div class="kutu">
+                <img src="icons/clipboard.png" width="20px" height="20px" alt="">
+                <h3>Details</h3>
+            </div>
+            <div class="kutu">
+                <img src="icons/menu-dots.png" width="20px" height="20px" alt="">
+                <h3>More</h3>
+            </div>
+        </div>
+        <div class="alt">
+            <div class="yukari">
+                <div class="nvıdıa">
+                    <img src="icons/Ekran Resmi 2025-07-29 15.29.57.png" width="50px" height="50px" alt="">
+                    <div class="bilgi">
+                        <p><b>NVIDIA</b></p>
+                        <p class="gri">Yesterday, 1:35 PM</p>
+                    </div>
+                </div>
+                <div class="dolar">
+                    <p><b>-$17.80</b></p>
+                    <p class="gri">0.05 NVDA</p>
+                </div>
+
+            </div>
+            <div class="asagi">
+                <div class="tesla">
+                    <img src="icons/Ekran Resmi 2025-07-29 15.30.35.png" width="50px" height="50px" alt="">
+                    <div class="bilgi">
+                        <p><b>Tesla</b></p>
+                        <p class="gri">Sep 27, 6:21 PM</p>
+                    </div>
+                </div>
+                <div class="dolar">
+                    <p><b>-$10 000.00</b></p>
+                    <p class="gri">0.12 TSLA</p>
+                </div>
+
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>

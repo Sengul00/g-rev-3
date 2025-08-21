@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kur</title>
+
+
+
+    <style>
+        body{
+            font-family: 'Roboto', sans-serif;
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+        }
+        .container{
+            display: grid;
+            background-color: #1f2022;
+            border-radius:2px;
+            padding: 30px;
+            width: 300px;
+            margin: auto;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.05);
+            display: grid;
+            grid-template-rows: 1fr 1fr;
+        }
+        .üst{
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            gap: 4px;
+        }
+        .alt{
+            display: grid;
+            grid-auto-flow: column;
+            align-items: end;
+            margin-top: 20px;
+        }
+        .dolar{
+            font-size: 30px;
+            color:#7f8887 ;
+        }
+        .büyük{
+            color: #FFFFFF;       
+            font-size: 48px;      
+            font-weight: bold;    
+            text-align: center;
+        }
+        .kücük{
+            font-size: 30px;
+            color: #7f8887;
+        }
+        .birim{
+            color: #7f8887;     
+            font-size: 20px;
+            margin: 5px;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        .birim:nth-child(1){
+            color: white;
+        }
+        .birim:nth-child(5){
+            margin-bottom: 8px;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="üst">
+            <div class="dolar"><b>$</b></div>
+            <div class="büyük">1324</div>
+            <div class="kücük">26</div>
+        </div>
+        <div class="alt">
+            <div class="birim">USD</div>
+            <div class="birim">EUR</div>
+            <div class="birim">BTC</div>
+            <div class="birim">ETH</div>
+            <div class="birim">...</div>
+        </div>
+        
+        
+    </div>
+</body>
+</html>
